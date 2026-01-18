@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MysticSnaps AI Support</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Source+Sans+3:wght@400;500;600&display=swap");
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f0ea;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #6f3ef5;
+        --accent-2: #f6b26b;
+        --border: #ece4dd;
+        --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Source Sans 3", "Helvetica Neue", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 10% 0%, rgba(111, 62, 245, 0.12), transparent 45%),
+          radial-gradient(circle at 90% 10%, rgba(246, 178, 107, 0.18), transparent 40%),
+          var(--bg);
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 32px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .brand img {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        box-shadow: 0 10px 24px rgba(111, 62, 245, 0.2);
+      }
+
+      h1, h2, h3 {
+        font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .tagline {
+        margin: 6px 0 0;
+        color: var(--muted);
+      }
+
+      .nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .chip {
+        padding: 8px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .hero {
+        background: var(--card);
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-bottom: 26px;
+      }
+
+      .hero h2 {
+        font-size: 24px;
+        margin-bottom: 8px;
+      }
+
+      .hero p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .cta {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 18px;
+        padding: 20px;
+        border: 1px solid var(--border);
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+      }
+
+      ul {
+        padding-left: 18px;
+        margin: 0;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .meta {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 24px;
+      }
+
+      footer {
+        margin-top: 28px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <img src="logo.png" alt="MysticSnaps AI logo" />
+          <div>
+            <h1>MysticSnaps AI Support</h1>
+            <p class="tagline">Fast help for subscriptions, credits, and generations.</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="chip" href="privacy.html">Privacy Policy</a>
+          <a class="chip" href="terms.html">Terms of Service</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div>
+          <h2>Contact Support</h2>
+          <p>Email us and include your Apple ID email plus a short description.</p>
+          <a class="cta" href="mailto:studylyfe99@gmail.com">studylyfe99@gmail.com</a>
+        </div>
+        <div>
+          <h2>Quick Actions</h2>
+          <p>Need to restore purchases or delete your account?</p>
+          <p>Open the app: Settings &rarr; Restore Purchases / Delete Account.</p>
+        </div>
+      </section>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Common Questions</h3>
+          <ul>
+            <li><strong>Credits reset:</strong> Weekly after your subscription renews.</li>
+            <li><strong>Generation fails:</strong> Confirm you are signed in and have credits.</li>
+            <li><strong>Images not saved:</strong> Enable Photos access in iOS Settings.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Billing & Subscriptions</h3>
+          <ul>
+            <li>Subscriptions are managed by Apple.</li>
+            <li>Cancel anytime in iOS Settings &rarr; Subscriptions.</li>
+            <li>Restore purchases in the app Settings.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="meta">Last updated: 2025-01-01</p>
+      <footer>Thank you for using MysticSnaps AI.</footer>
+    </div>
+  </body>
+</html>
